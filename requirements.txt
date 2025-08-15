@@ -1,0 +1,2 @@
+pulumi==3.189
+pulumi_gcp~=8.18.0
